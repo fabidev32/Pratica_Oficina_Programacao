@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css" class="stylesheet" />
+  </head>
+  <body>
+    <!-- ☀️ ETAPA 01
+    Início: simplesmente exibir o resultado da soma e 
+    depois adicionar as outras operações matemáticas
+
+    <div class="soma-resultado"></div>
+    <div class="subtracao-resultado"></div>
+    <div class="multiplicacao-resultado"></div>
+    <div class="divisao-resultado"></div> -->
+
+    <div class="caixa">
+      <div class="calculadora">
+        <div class="div_soma">
+          <h2 id="somar">Somar</h2>
+          <form class="form_soma">
+            <input
+              type="text"
+              placeholder="Digite o primeiro número"
+              id="soma_numero1"
+            />
+            <input
+              type="text"
+              placeholder="Digite o segundo número"
+              id="soma_numero2"
+            />
+            <input type="submit" id="botao-somar" value="Calcular" />
+            <p id="resultado_soma"></p>
+          </form>
+        </div>
+
+        <div class="div_subtracao">
+          <h2 id="subtrair">Subtrair</h2>
+          <form class="form_subtracao">
+            <input
+              type="text"
+              placeholder="Digite o primeiro número"
+              id="subtracao_numero1"
+            />
+            <input
+              type="text"
+              placeholder="Digite o segundo número"
+              id="subtracao_numero2"
+            />
+            <input type="submit" id="botao-subtrair" value="Calcular" />
+            <p id="resultado_subtracao"></p>
+          </form>
+        </div>
+
+        <div class="div_multiplicacao">
+          <h2 id="multiplicar">Multiplicar</h2>
+          <form class="form_multiplicacao">
+            <input
+              type="text"
+              placeholder="Digite o primeiro número"
+              id="multiplicacao_numero1"
+            />
+            <input
+              type="text"
+              placeholder="Digite o segundo número"
+              id="multiplicacao_numero2"
+            />
+            <input type="submit" id="botao-multiplicar" value="Calcular" />
+            <p id="resultado_multiplicacao"></p>
+          </form>
+        </div>
+
+        <div class="div_divisao">
+          <h2 id="dividir">Dividir</h2>
+          <form class="form_divisao">
+            <input
+              type="text"
+              placeholder="Digite o primeiro número"
+              id="divisao_numero1"
+            />
+            <input
+              type="text"
+              placeholder="Digite o segundo número"
+              id="divisao_numero2"
+            />
+            <input type="submit" id="botao-dividir" value="Calcular" />
+            <p id="resultado_divisao"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
